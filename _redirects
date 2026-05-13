@@ -1,0 +1,4 @@
+/client/* https://client.accutech-it.com/:splat 302
+/staff/* https://staff.accutech-it.com/:splat 302
+/client https://client.accutech-it.com/ 302
+/staff https://staff.accutech-it.com/ 302
